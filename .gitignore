@@ -1,0 +1,47 @@
+# Ignorar ambiente virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Ignorar cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ignorar banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignorar arquivos de teste
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Ignorar arquivos do editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs
+*.log
+
+# Ignorar arquivos de distribuição
+dist/
+build/
+*.egg-info/
+
+# Ignorar arquivos temporários
+*.tmp
+*.temp
